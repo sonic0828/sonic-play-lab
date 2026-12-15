@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换一步重玩 · Sonic Play Lab</title>
+<meta name="description" content="香菇、茄子还是青椒？只挪一串，看看能不能连上两盘。再把一局失败倒回去，看看换一步能不能翻盘。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><a href="../">SONIC PLAY LAB</a><span>01　换一步重玩</span></header>
+<nav aria-label="切换实验"><a href="#quiz">① 烤串挑战</a><a href="#replay">② 失败回放</a></nav>
+<section id="quiz">
+<h1>只挪一串，能上两盘吗？</h1>
+<p>同一个烤架凑齐三串相同的食材，就能装盘。你挪哪串？</p>
+<div class="choices" id="foods"><button>A 香菇</button><button>B 茄子</button><button>C 青椒</button></div>
+<div id="dish" role="status"></div>
+<img id="picture" src="quiz.webp" width="1082" height="1453" alt="A 是右下的香菇，B 和 C 是右侧中间的茄子和青椒">
+<small>《烧烤消消消》游戏截图 · AI 手绘标注</small>
+<div id="explain" hidden>
+<p>左下角的小纸条预告了三只虾。把 C 拖到两串青椒中间，青椒装盘后，烤虾补上来，正好再凑一盘。</p>
+<button id="reset">回到开局，再选一次</button>
+<aside>从 X 长文来的朋友，关掉此页或切回文章，从「如果刚才时间到了呢？」继续读。</aside>
+</div>
+</section>
+<section id="replay" hidden>
+<h1>哪条路最后能翻盘？</h1>
+<p>另一款游戏的匿名模拟里，最后一次有效操作后又过了 <b>43 秒</b>才判负。把这一局倒回那次操作之前，换个选法。</p>
+<p>有的走法很快就能接着操作，有的还得多等几秒。你猜，等得最短的那条能赢吗？</p>
+<div class="choices" id="routes">
+<button>走法 1<small>等 12 秒</small></button><button>走法 2<small>等 8.75 秒</small></button><button>走法 3<small>等 9.5 秒</small></button>
+</div>
+<div id="result" hidden>
+<div class="compare" aria-live="polite"><div id="original"></div><div id="alternative"></div></div>
+<p id="finding"></p>
+<details><summary>展开全部走法，对照结局</summary>
+<table><thead><tr><th>选择</th><th>下次操作</th><th>结束时间</th><th>结果</th></tr></thead><tbody></tbody></table>
+<small>表中时间从开局算起。横线表示该局此后没有有效操作。</small>
+</details>
+<aside>想看我接下来准备怎么测？切回 X 长文，从「我还欠玩家一张『小纸条』吗？」继续读。</aside>
+</div>
+<small>这里展示已经跑完的记录。各条路都在第 20.75 秒换一次选择，随后交给同一套模拟策略继续玩。每种只跑一次，不能当作胜率或真人等待时间。</small>
+</section>
+</main>
+<script src="play.js"></script>
+</body>
+</html>

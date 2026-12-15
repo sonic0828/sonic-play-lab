@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#faf5e9;color:#173e37;font:16px/1.65 system-ui,"PingFang SC",sans-serif}
+main{max-width:590px;padding:16px clamp(14px,4vw,24px) 48px;margin:auto}
+header,nav,.choices,.compare{display:flex;align-items:center;gap:8px}
+header{justify-content:space-between;font-size:13px;color:#60746b}
+a{color:#006c5d;text-decoration:none;font-weight:750}
+header a{letter-spacing:.07em}
+nav{margin:16px 0 20px;border-bottom:1px solid #d6d7ca}
+nav a{flex:1;text-align:center;color:#63736e;padding:9px 0;border-bottom:3px solid transparent}
+nav a[aria-current]{color:#006253;border-color:currentColor}
+h1{font-size:clamp(24px,5vw,32px);line-height:1.3;margin:0 0 8px}
+p{margin:8px 0 14px}
+button{appearance:none;color:#123e38;background:#fffef9;border:1px solid #81a69a;border-radius:12px;min-height:46px;padding:9px 0;font:inherit;font-weight:680;cursor:pointer;flex:1}
+button:hover{background:#fff2b5}
+button[aria-pressed=true]{background:#006253;color:white;border-color:#006253}
+button small{color:inherit;margin:0}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e38627;outline-offset:2px}
+img{display:block;width:100%;max-width:min(390px,44vh);height:auto;margin:14px auto 4px;border-radius:13px}
+small{color:#566d64;font-size:13px;display:block;margin:12px 0}
+#quiz small{text-align:center;margin:6px 0}
+#dish:not(:empty),aside{padding:12px 14px;margin:14px 0;background:#ffedac;border-radius:12px}
+#reset{width:100%;font-size:15px}
+aside{background:#e4eee5;font-size:15px}
+.compare{margin:20px 0 12px;align-items:stretch}
+.compare div{flex:1;padding:14px 10px;background:#f0e5d2;border-radius:14px;font-size:14px}
+.compare div+div{background:#dbece1}
+.compare b{display:block;font-size:24px}
+summary{font-weight:700;cursor:pointer;color:#016659;padding:6px 0}
+table{font-size:14px;width:100%;text-align:center;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:6px 0;border-bottom:1px solid #dadacb}
+.win{color:#006253;background:#e0efe6;font-weight:bold}
